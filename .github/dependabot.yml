@@ -9,3 +9,6 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      - dependency-name: "org.apache.karaf.tooling:karaf-maven-plugin"
+        versions: [">= 4.0.0"]
